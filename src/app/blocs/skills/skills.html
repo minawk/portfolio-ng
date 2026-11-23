@@ -6,7 +6,14 @@
   <p i18n="@@skillsIntro">Classées selon mon niveau de maîtrise.</p>
   @for (group of groups; track group.title) {
     <section class="group">
-      <h3>{{ group.title }}</h3>
+      <h3>
+        <span>{{ group.title }}</span>
+        <span class="level" aria-hidden="true">
+          @for (step of maxLevel; track step) {
+            <span [class.on]="step <= group.level"></span>
+          }
+        </span>
+      </h3>
       <ul>
         @for (skill of group.skills; track skill.name) {
           <li>

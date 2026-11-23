@@ -8,6 +8,8 @@ interface Skill {
 
 interface SkillGroup {
   title: string;
+  /** Mastery from 1 to 5, shown as a decorative meter next to the title. */
+  level: number;
   skills: readonly Skill[];
 }
 
@@ -18,38 +20,41 @@ interface SkillGroup {
   styleUrl: './skills.scss',
 })
 export class Skills {
+  protected readonly maxLevel = [1, 2, 3, 4, 5] as const;
+
   protected readonly groups: readonly SkillGroup[] = [
     {
       title: $localize`:@@skillsExpert:Expert`,
+      level: 5,
       skills: [
         { name: 'Angular', icon: 'angular' },
-        { name: 'RxJS', icon: 'rxjs' },
         { name: 'TypeScript', icon: 'typescript' },
         { name: 'JavaScript', icon: 'javascript' },
-        { name: 'Nest.js', icon: 'nest' },
-        { name: 'Node.js', icon: 'node' },
-        { name: 'MySQL', icon: 'mysql' },
-        { name: 'Git', icon: 'git' },
+        { name: 'RxJS', icon: 'rxjs' },
         { name: 'HTML', icon: 'html' },
         { name: 'SCSS', icon: 'scss' },
+        { name: 'MySQL', icon: 'mysql' },
         { name: 'REST API', icon: 'rest' },
+        { name: 'Git', icon: 'git' },
       ],
     },
     {
       title: $localize`:@@skillsAdvanced:Avancé`,
+      level: 4,
       skills: [
-        { name: 'PostgreSQL', icon: 'postgres' },
-        { name: 'Docker', icon: 'docker' },
-        { name: 'Ionic', icon: 'ionic' },
-        { name: 'Capacitor', icon: 'capacitor' },
+        { name: 'Node.js', icon: 'node' },
+        { name: 'Nest.js', icon: 'nest' },
+        { name: 'Express', icon: 'express' },
         { name: 'Vue.js', icon: 'vue' },
         { name: 'Nuxt.js', icon: 'nuxt' },
+        { name: 'Ionic', icon: 'ionic' },
+        { name: 'Capacitor', icon: 'capacitor' },
         { name: 'Socket.io', icon: 'socket' },
         { name: 'RabbitMQ', icon: 'rabbitmq' },
-        { name: 'Redis', icon: 'redis' },
         { name: 'Keycloak', icon: 'keycloak' },
+        { name: 'PostgreSQL', icon: 'postgres' },
+        { name: 'Docker', icon: 'docker' },
         { name: 'AWS S3', icon: 'cloud' },
-        { name: 'Python', icon: 'python' },
         { name: 'Jest', icon: 'testing' },
         { name: 'Linux', icon: 'linux' },
         { name: 'UML', icon: 'uml' },
@@ -57,7 +62,22 @@ export class Skills {
       ],
     },
     {
+      title: $localize`:@@skillsIntermediate:Intermédiaire`,
+      level: 3,
+      skills: [{ name: 'React', icon: 'react' }],
+    },
+    {
+      title: $localize`:@@skillsBasics:Notions`,
+      level: 2,
+      skills: [
+        { name: 'Python', icon: 'python' },
+        { name: 'PHP', icon: 'php' },
+        { name: 'Redis', icon: 'redis' },
+      ],
+    },
+    {
       title: $localize`:@@skillsExploring:Exploration et académique`,
+      level: 1,
       skills: [
         { name: 'C++', icon: 'cpp' },
         { name: 'SQLite', icon: 'sqlite' },

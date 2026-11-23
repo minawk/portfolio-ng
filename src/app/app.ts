@@ -17,8 +17,8 @@ export class App {
   private readonly meta = inject(Meta);
 
   constructor() {
-    const title = $localize`:@@pageTitle:Benjamina Randrianasolo (minawk) - Développeur Angular / Fullstack`;
-    const description = $localize`:@@pageDescription:Portfolio de Benjamina Randrianasolo (minawk), développeur Angular / Fullstack à Antananarivo, Madagascar.`;
+    const title = $localize`:@@pageTitle:Benjamina Randrianasolo (minawk) - Développeur Fullstack TypeScript / Node.js`;
+    const description = $localize`:@@pageDescription:Portfolio de Benjamina Randrianasolo (minawk), développeur fullstack TypeScript / Node.js spécialisé en Angular, à Antananarivo, Madagascar.`;
     const isEnglish = $localize.locale === 'en';
     const pageUrl = isEnglish ? 'https://minawk.dev/en/' : 'https://minawk.dev/';
 
@@ -84,7 +84,7 @@ export class App {
           alternateName: ['minawk', 'Benjamina'],
           givenName: 'Benjamina',
           familyName: 'Randrianasolo',
-          jobTitle: $localize`:@@heroRole:Développeur Angular / Fullstack`,
+          jobTitle: $localize`:@@heroRole:Développeur Fullstack TypeScript / Node.js`,
           description,
           url: 'https://minawk.dev/',
           image: 'https://minawk.dev/og.jpg',
@@ -97,10 +97,13 @@ export class App {
           },
           sameAs: ['https://www.linkedin.com/in/minawk/', 'https://github.com/minawk'],
           knowsAbout: [
-            'Angular',
             'TypeScript',
-            'Nest.js',
             'Node.js',
+            'Angular',
+            'Nest.js',
+            'Express',
+            'Vue.js',
+            'React',
             'Ionic',
             'Fullstack development',
           ],
