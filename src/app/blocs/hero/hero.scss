@@ -1,47 +1,20 @@
 @use 'mixins' as *;
 
 .hero {
+  @include band(var(--color-hero-bg));
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
-    'identity portrait'
-    'copy copy';
-  align-items: center;
-  align-content: start;
-  gap: 1.25rem 1rem;
-  padding-block: 1.75rem 2.5rem;
+    'portrait'
+    'copy';
+  gap: var(--space-8);
+  padding-block: var(--space-12) var(--space-16);
+  color: var(--color-hero-text);
 
-  @include screen(768px) {
-    grid-template-areas:
-      'identity portrait'
-      'copy portrait';
-    align-content: center;
-    column-gap: 4rem;
-    row-gap: 1rem;
-    min-height: calc(100dvh - var(--header-height));
-    padding-block: 2rem 3rem;
-  }
-
-  .identity {
-    grid-area: identity;
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
-  }
-
-  img {
-    grid-area: portrait;
-    justify-self: end;
-    width: 7.25rem;
-    height: 7.25rem;
-    border-radius: 50%;
-    object-fit: cover;
-
-    @include screen(768px) {
-      align-self: center;
-      width: 18rem;
-      height: 18rem;
-    }
+  @include screen($lg) {
+    grid-template-areas: 'copy portrait';
+    grid-template-columns: minmax(0, 1fr) 20rem;
+    column-gap: var(--space-16);
+    padding-block: var(--space-24) var(--space-16);
   }
 
   .copy {
@@ -49,141 +22,111 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 1rem;
-    max-width: 40rem;
+  }
+
+  .handle {
+    margin: 0 0 var(--space-2);
+    color: var(--color-hero-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-base);
   }
 
   h1 {
     margin: 0;
-    font-size: clamp(1.7rem, 7.5vw, 2.15rem);
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    line-height: 1.05;
+    font-size: var(--text-4xl);
+    letter-spacing: -0.02em;
+    line-height: var(--leading-tight);
 
-    @include screen(768px) {
-      font-size: 3.75rem;
+    @include screen($md) {
+      font-size: var(--text-5xl);
+    }
+
+    @include screen($lg) {
+      font-size: var(--text-6xl);
     }
   }
 
-  .handle {
-    display: block;
-    margin-top: 0.25rem;
-    color: var(--color-text-muted);
-    font-size: 1rem;
-    font-weight: 500;
-    letter-spacing: 0.02em;
-  }
-
   .role {
-    margin: 0;
-    color: var(--color-accent);
-    font-size: 1.125rem;
-    font-weight: 700;
+    margin: var(--space-3) 0 0;
+    color: var(--color-hero-muted);
+    font-size: var(--text-xl);
+    font-weight: var(--weight-bold);
+    line-height: var(--leading-snug);
   }
 
-  .copy > p,
+  .intro {
+    margin: var(--space-8) 0 0;
+  }
+
   .detail {
-    margin: 0;
-    color: var(--color-text-muted);
-    font-size: 1.0625rem;
-    line-height: 1.65;
-  }
-
-  .detail,
-  .focus {
     display: none;
-  }
+    margin: var(--space-4) 0 0;
+    color: var(--color-hero-muted);
 
-  .detail {
-    @include screen(768px) {
+    @include screen($md) {
       display: block;
     }
   }
 
-  .focus {
+  .stack {
+    display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin: 0.25rem 0 0;
+    gap: 0 var(--space-2);
+    margin: var(--space-6) 0 0;
     padding: 0;
+    color: var(--color-hero-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
     list-style: none;
 
-    @include screen(768px) {
-      display: flex;
-    }
-
-    li {
-      padding: 0.3rem 0.75rem;
-      border: 1px solid transparent;
-      border-radius: var(--radius-xs);
-      background: color-mix(in srgb, var(--color-accent) 14%, transparent);
-      color: var(--color-accent);
-      font-size: 0.875rem;
-      font-weight: 700;
-      transition:
-        background-color 0.15s ease,
-        border-color 0.15s ease;
-
-      &:hover {
-        border-color: var(--color-secondary);
-        background: color-mix(in srgb, var(--color-secondary) 35%, var(--color-surface));
-      }
+    li + li::before {
+      content: '·' / '';
+      margin-right: var(--space-2);
     }
   }
 
   .actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 0.5rem;
-  }
-
-  a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    min-height: 2.75rem;
-    padding: 0.5rem 1.25rem;
-    border-radius: var(--radius-sm);
-    font-weight: 700;
-    text-decoration: none;
-    transition:
-      background-color 0.15s ease,
-      border-color 0.15s ease,
-      color 0.15s ease,
-      box-shadow 0.2s ease;
-
-    app-icon {
-      width: 1.15rem;
-      height: 1.15rem;
-    }
+    gap: var(--space-3);
+    margin-top: var(--space-8);
   }
 
   .primary {
-    background: var(--color-accent);
-    color: var(--color-accent-contrast);
-    box-shadow: var(--elevation-1);
-
-    &:hover {
-      background: var(--color-secondary);
-      color: var(--color-secondary-contrast);
-      box-shadow: var(--elevation-2);
-    }
-
-    &:active {
-      background: color-mix(in srgb, var(--color-secondary) 75%, black);
-      color: var(--color-secondary-contrast);
-      box-shadow: var(--elevation-1);
-    }
+    @include button-primary;
   }
 
   .secondary {
-    border: 1px solid color-mix(in srgb, var(--color-text) 16%, transparent);
-    color: var(--color-text);
+    @include button-secondary;
+    border-color: var(--color-hero-muted);
+    color: var(--color-hero-text);
 
     &:hover {
-      border-color: var(--color-secondary);
-      background: color-mix(in srgb, var(--color-secondary) 35%, var(--color-surface));
+      border-color: var(--color-hero-muted);
+      background: var(--color-highlight);
+    }
+  }
+
+  /* A solid, unblurred offset block gives depth without breaking the flat look. */
+  .portrait {
+    grid-area: portrait;
+    width: 7.5rem;
+    margin: 0 var(--space-2) var(--space-2) 0;
+    border-radius: var(--radius);
+    box-shadow: var(--space-2) var(--space-2) 0 var(--color-frame);
+
+    @include screen($lg) {
+      align-self: end;
+      width: 100%;
+      margin: 0 var(--space-4) calc(var(--space-16) * -1 - var(--space-4)) 0;
+      box-shadow: var(--space-4) var(--space-4) 0 var(--color-frame);
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius);
     }
   }
 }
