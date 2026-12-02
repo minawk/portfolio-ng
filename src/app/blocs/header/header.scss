@@ -4,25 +4,28 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  border-bottom: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
-  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
-  backdrop-filter: blur(12px);
+  border-top: 4px solid var(--color-primary);
+  background: var(--color-bg);
+  box-shadow: 0 1px 0 var(--color-border);
 
   .shell {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    padding-block: 0.65rem;
+    gap: var(--space-2);
+    min-height: calc(var(--header-height) - 4px);
   }
 
   .brand {
     display: inline-flex;
     align-items: center;
-    gap: 0.55rem;
+    gap: var(--space-3);
     min-width: 0;
+    min-height: 2.75rem;
     margin-right: auto;
-    color: inherit;
-    font-weight: 700;
+    color: var(--color-text);
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    font-weight: var(--weight-bold);
     text-decoration: none;
 
     img {
@@ -46,18 +49,22 @@
     width: 2.75rem;
     height: 2.75rem;
     padding: 0;
-    border: 1px solid color-mix(in srgb, var(--color-text) 16%, transparent);
-    border-radius: var(--radius-sm);
-    background: var(--color-surface);
+    border: 0;
+    border-radius: var(--radius);
+    background: transparent;
     color: var(--color-text);
     cursor: pointer;
 
-    app-icon {
-      width: 1.25rem;
-      height: 1.25rem;
+    &:hover {
+      background: var(--color-hover);
     }
 
-    @include screen(768px) {
+    app-icon {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    @include screen($lg) {
       display: none;
     }
   }
@@ -65,48 +72,56 @@
   .controls {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
-    gap: 0.35rem;
+    justify-content: space-between;
+    gap: var(--space-1);
+    padding-bottom: var(--space-3);
+    margin-bottom: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
   }
 
   nav {
-    inset: calc(var(--header-height) + 0.5rem) var(--page-gutter) auto;
+    inset: calc(var(--header-height) + var(--space-2)) var(--page-gutter) auto;
     width: auto;
     height: auto;
-    max-height: calc(100dvh - var(--header-height) - 1.5rem);
+    max-height: calc(100dvh - var(--header-height) - var(--space-6));
     margin: 0;
-    padding: 0.75rem;
+    padding: var(--space-3);
     overflow: auto;
-    border: 1px solid var(--card-border);
-    border-radius: var(--radius-md);
+    border: 0;
+    border-radius: var(--radius-lg);
     background: var(--color-surface);
     color: var(--color-text);
-    box-shadow: var(--elevation-4);
+    box-shadow: var(--shadow-4);
 
     &:popover-open {
       display: flex;
       flex-direction: column;
-      gap: 0.25rem;
     }
 
     a {
       display: flex;
       align-items: center;
       min-height: 2.75rem;
-      padding: 0.35rem 0.85rem;
-      border-radius: var(--radius-sm);
-      color: var(--color-text);
-      font-weight: 600;
+      padding: var(--space-1) var(--space-4);
+      border-left: 3px solid transparent;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      color: var(--color-text-muted);
+      font-size: var(--text-base);
+      font-weight: var(--weight-bold);
       text-decoration: none;
 
-      &:hover,
+      &:hover {
+        background: var(--color-hover);
+        color: var(--color-text);
+      }
+
       &[aria-current='true'] {
-        background: color-mix(in srgb, var(--color-accent) 14%, transparent);
-        color: var(--color-accent);
+        border-left-color: var(--color-accent);
+        color: var(--color-text);
       }
     }
 
-    @include screen(768px) {
+    @include screen($lg) {
       &[popover] {
         position: static;
         display: flex;
@@ -115,31 +130,45 @@
       flex: 1;
       flex-direction: row;
       align-items: center;
-      gap: 0.15rem;
+      justify-content: flex-end;
+      gap: var(--space-1);
       inset: auto;
       width: auto;
       max-height: none;
       margin: 0;
       padding: 0;
       overflow: visible;
-      border: 0;
+      border-radius: 0;
       background: transparent;
       box-shadow: none;
 
       .controls {
         order: 1;
-        margin-left: auto;
+        margin: 0 0 0 var(--space-4);
+        padding: 0 0 0 var(--space-4);
+        border-bottom: 0;
+        border-left: 1px solid var(--color-border);
       }
 
       a {
-        min-height: 2.75rem;
-        padding: 0.25rem 0.65rem;
-        border-radius: var(--radius-sm);
+        position: relative;
+        padding: var(--space-1) var(--space-3);
+        border-left: 0;
+        border-radius: var(--radius);
 
-        &:hover,
-        &[aria-current='true'] {
+        &:hover {
           background: transparent;
-          color: var(--color-accent);
+        }
+
+        &[aria-current='true']::after {
+          content: '';
+          position: absolute;
+          right: var(--space-3);
+          bottom: 0.35rem;
+          left: var(--space-3);
+          height: 3px;
+          border-radius: 2px;
+          background: var(--color-accent);
         }
       }
     }
