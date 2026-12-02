@@ -1,17 +1,10 @@
-import { afterNextRender, Component, ElementRef, inject } from '@angular/core';
-import { revealOnScroll } from '../../utils/reveal-on-scroll';
+import { NgOptimizedImage } from '@angular/common';
+import { Component } from '@angular/core';
 
 @Component({
+  imports: [NgOptimizedImage],
   selector: 'app-footer',
   templateUrl: './footer.html',
   styleUrl: './footer.scss',
 })
-export class Footer {
-  private readonly host = inject(ElementRef<HTMLElement>);
-
-  constructor() {
-    afterNextRender(() => {
-      revealOnScroll(this.host.nativeElement);
-    });
-  }
-}
+export class Footer {}

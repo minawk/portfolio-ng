@@ -1,207 +1,226 @@
-<section class="contact reveal" id="contact">
-  <h2>
-    <app-icon name="mail" />
-    <span i18n="@@contactTitle">Contact</span>
-  </h2>
-  <p class="lead" i18n="@@contactLead">Un projet, une opportunité ou une mission : écrivez-moi.</p>
-  <div class="layout">
-    <div class="aside">
-      <ul class="details">
-        <li>
-          <span class="mark" aria-hidden="true">
-            <app-icon name="mail" />
-          </span>
-          <span class="text">
-            <span class="label" i18n="@@contactEmail">E-mail</span>
-            <a href="mailto:contact@minawk.dev">contact@minawk.dev</a>
-          </span>
-          <button
-            type="button"
-            class="copy-button"
-            i18n-aria-label="@@contactCopyEmail"
-            aria-label="Copier l'adresse e-mail"
-            (click)="copy('contact@minawk.dev', 'email')"
-          >
-            <app-icon name="copy" />
-            @if (copied() === 'email') {
-              <span i18n="@@contactCopied">Copié</span>
-            } @else {
-              <span i18n="@@contactCopy">Copier</span>
+<section class="section contact reveal" id="contact">
+  <svg class="map" viewBox="0 0 152 292" aria-hidden="true" focusable="false">
+    <path
+      d="M124.1 14 130.4 27 138 43 141.2 60.4 143.3 73 147.1 80.4 142.8 90 137.1 86 133.1 83.6 131.3 92 133.2 99 130 113 126.6 127 126.6 138 118.6 161.6 112.3 181 106.5 199.6 100.4 218 96.8 231.4 92.4 242 85.8 261 80.6 275.6 67.7 279 54.4 286 45.8 287 31.6 277 22.1 265 17.7 242 16.4 227 12 210 20.2 197 29.3 180.6 31.6 165 24 136 24.9 119 32.6 99 48.7 94 68.1 89.4 81 77 95.2 67.6 99.1 55 105.7 45 114.2 39 119 27 124.7 21Z"
+    />
+    <circle cx="91" cy="153" r="3.5" />
+  </svg>
+  <header class="intro">
+    <h2 i18n="@@contactTitle">Contact</h2>
+    <p i18n="@@contactLead">Un projet, une opportunité ou une mission : écrivez-moi.</p>
+    <ul class="details">
+      <li>
+        <span class="mark" aria-hidden="true">
+          <app-icon name="mail" />
+        </span>
+        <span class="text">
+          <span class="label" i18n="@@contactEmail">E-mail</span>
+          <a href="mailto:contact@minawk.dev">contact@minawk.dev</a>
+        </span>
+        <button
+          type="button"
+          class="copy-button"
+          i18n-aria-label="@@contactCopyEmail"
+          aria-label="Copier l'adresse e-mail"
+          (click)="copy('contact@minawk.dev', 'email')"
+        >
+          <app-icon name="copy" />
+          @if (copied() === 'email') {
+            <span i18n="@@contactCopied">Copié</span>
+          } @else {
+            <span i18n="@@contactCopy">Copier</span>
+          }
+        </button>
+      </li>
+      <li>
+        <span class="mark" aria-hidden="true">
+          <app-icon name="phone" />
+        </span>
+        <span class="text">
+          <span class="label" i18n="@@contactPhone">Téléphone</span>
+          <a href="tel:+261343918756">+261 34 39 187 56</a>
+        </span>
+        <button
+          type="button"
+          class="copy-button"
+          i18n-aria-label="@@contactCopyPhone"
+          aria-label="Copier le numéro de téléphone"
+          (click)="copy('+261 34 39 187 56', 'phone')"
+        >
+          <app-icon name="copy" />
+          @if (copied() === 'phone') {
+            <span i18n="@@contactCopied">Copié</span>
+          } @else {
+            <span i18n="@@contactCopy">Copier</span>
+          }
+        </button>
+      </li>
+      <li>
+        <span class="mark" aria-hidden="true">
+          <app-icon name="pin" />
+        </span>
+        <span class="text">
+          <span class="label" i18n="@@contactPlace">Localisation</span>
+          <span i18n="@@aboutLocation">Antananarivo, Madagascar</span>
+        </span>
+      </li>
+    </ul>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/minawk/" aria-label="LinkedIn" target="_blank">
+        <app-icon name="linkedin" />
+      </a>
+      <a href="https://github.com/minawk" aria-label="GitHub" target="_blank">
+        <app-icon name="github" />
+      </a>
+    </div>
+  </header>
+  <form class="body" [formRoot]="contactForm">
+    <div class="honeypot" aria-hidden="true" inert>
+      <label for="contact-website">Website</label>
+      <input
+        id="contact-website"
+        type="text"
+        name="website"
+        tabindex="-1"
+        autocomplete="off"
+        [value]="honeypot()"
+        (input)="onHoneypot($event)"
+      />
+    </div>
+    <div class="row">
+      <div>
+        <label for="contact-name" i18n="@@contactName">Nom</label>
+        <input
+          id="contact-name"
+          type="text"
+          autocomplete="name"
+          [formField]="contactForm.name"
+          [attr.aria-invalid]="
+            contactForm.name().touched() && contactForm.name().invalid() ? true : null
+          "
+          [attr.aria-describedby]="
+            contactForm.name().touched() && contactForm.name().invalid()
+              ? 'contact-name-error'
+              : null
+          "
+        />
+        <div id="contact-name-error">
+          @if (contactForm.name().touched()) {
+            @for (error of contactForm.name().errors(); track error.kind) {
+              <p aria-live="polite">
+                <app-icon name="alert" />
+                {{ error.message }}
+              </p>
             }
-          </button>
-        </li>
-        <li>
-          <span class="mark" aria-hidden="true">
-            <app-icon name="phone" />
-          </span>
-          <span class="text">
-            <span class="label" i18n="@@contactPhone">Téléphone</span>
-            <a href="tel:+261343918756">+261 34 39 187 56</a>
-          </span>
-          <button
-            type="button"
-            class="copy-button"
-            i18n-aria-label="@@contactCopyPhone"
-            aria-label="Copier le numéro de téléphone"
-            (click)="copy('+261 34 39 187 56', 'phone')"
-          >
-            <app-icon name="copy" />
-            @if (copied() === 'phone') {
-              <span i18n="@@contactCopied">Copié</span>
-            } @else {
-              <span i18n="@@contactCopy">Copier</span>
+          }
+        </div>
+      </div>
+      <div>
+        <label for="contact-email" i18n="@@contactEmail">E-mail</label>
+        <input
+          id="contact-email"
+          type="email"
+          autocomplete="email"
+          [formField]="contactForm.email"
+          [attr.aria-invalid]="
+            contactForm.email().touched() && contactForm.email().invalid() ? true : null
+          "
+          [attr.aria-describedby]="
+            contactForm.email().touched() && contactForm.email().invalid()
+              ? 'contact-email-error'
+              : null
+          "
+        />
+        <div id="contact-email-error">
+          @if (contactForm.email().touched()) {
+            @for (error of contactForm.email().errors(); track error.kind) {
+              <p aria-live="polite">
+                <app-icon name="alert" />
+                {{ error.message }}
+              </p>
             }
-          </button>
-        </li>
-        <li>
-          <span class="mark" aria-hidden="true">
-            <app-icon name="pin" />
-          </span>
-          <span class="text">
-            <span class="label" i18n="@@contactPlace">Localisation</span>
-            <span i18n="@@aboutLocation">Antananarivo, Madagascar</span>
-          </span>
-        </li>
-      </ul>
-      <div class="social">
-        <a href="https://www.linkedin.com/in/minawk/" aria-label="LinkedIn" target="_blank">
-          <app-icon name="linkedin" />
-        </a>
-        <a href="https://github.com/minawk" aria-label="GitHub" target="_blank">
-          <app-icon name="github" />
-        </a>
+          }
+        </div>
       </div>
     </div>
-    <form [formRoot]="contactForm">
-      <div class="honeypot" aria-hidden="true" inert>
-        <label for="contact-website">Website</label>
-        <input
-          id="contact-website"
-          type="text"
-          name="website"
-          tabindex="-1"
-          autocomplete="off"
-          [value]="honeypot()"
-          (input)="onHoneypot($event)"
-        />
-      </div>
-      <div class="row">
-        <div>
-          <label for="contact-name" i18n="@@contactName">Nom</label>
-          <input
-            id="contact-name"
-            type="text"
-            autocomplete="name"
-            [formField]="contactForm.name"
-            [attr.aria-invalid]="
-              contactForm.name().touched() && contactForm.name().invalid() ? true : null
-            "
-            [attr.aria-describedby]="
-              contactForm.name().touched() && contactForm.name().invalid()
-                ? 'contact-name-error'
-                : null
-            "
-          />
-          <div id="contact-name-error">
-            @if (contactForm.name().touched()) {
-              @for (error of contactForm.name().errors(); track error.kind) {
-                <p aria-live="polite">{{ error.message }}</p>
-              }
-            }
-          </div>
-        </div>
-        <div>
-          <label for="contact-email" i18n="@@contactEmail">E-mail</label>
-          <input
-            id="contact-email"
-            type="email"
-            autocomplete="email"
-            [formField]="contactForm.email"
-            [attr.aria-invalid]="
-              contactForm.email().touched() && contactForm.email().invalid() ? true : null
-            "
-            [attr.aria-describedby]="
-              contactForm.email().touched() && contactForm.email().invalid()
-                ? 'contact-email-error'
-                : null
-            "
-          />
-          <div id="contact-email-error">
-            @if (contactForm.email().touched()) {
-              @for (error of contactForm.email().errors(); track error.kind) {
-                <p aria-live="polite">{{ error.message }}</p>
-              }
-            }
-          </div>
-        </div>
-      </div>
-      <div>
-        <label for="contact-subject" i18n="@@contactSubject">Objet</label>
-        <input
-          id="contact-subject"
-          type="text"
-          autocomplete="off"
-          [formField]="contactForm.subject"
-          [attr.aria-invalid]="
-            contactForm.subject().touched() && contactForm.subject().invalid() ? true : null
-          "
-          [attr.aria-describedby]="
-            contactForm.subject().touched() && contactForm.subject().invalid()
-              ? 'contact-subject-error'
-              : null
-          "
-        />
-        <div id="contact-subject-error">
-          @if (contactForm.subject().touched()) {
-            @for (error of contactForm.subject().errors(); track error.kind) {
-              <p aria-live="polite">{{ error.message }}</p>
-            }
+    <div>
+      <label for="contact-subject" i18n="@@contactSubject">Objet</label>
+      <input
+        id="contact-subject"
+        type="text"
+        autocomplete="off"
+        [formField]="contactForm.subject"
+        [attr.aria-invalid]="
+          contactForm.subject().touched() && contactForm.subject().invalid() ? true : null
+        "
+        [attr.aria-describedby]="
+          contactForm.subject().touched() && contactForm.subject().invalid()
+            ? 'contact-subject-error'
+            : null
+        "
+      />
+      <div id="contact-subject-error">
+        @if (contactForm.subject().touched()) {
+          @for (error of contactForm.subject().errors(); track error.kind) {
+            <p aria-live="polite">
+              <app-icon name="alert" />
+              {{ error.message }}
+            </p>
           }
-        </div>
-      </div>
-      <div>
-        <label for="contact-message" i18n="@@contactMessage">Message</label>
-        <textarea
-          id="contact-message"
-          rows="5"
-          [formField]="contactForm.message"
-          [attr.aria-invalid]="
-            contactForm.message().touched() && contactForm.message().invalid() ? true : null
-          "
-          [attr.aria-describedby]="
-            contactForm.message().touched() && contactForm.message().invalid()
-              ? 'contact-message-error'
-              : null
-          "
-        ></textarea>
-        <div id="contact-message-error">
-          @if (contactForm.message().touched()) {
-            @for (error of contactForm.message().errors(); track error.kind) {
-              <p aria-live="polite">{{ error.message }}</p>
-            }
-          }
-        </div>
-      </div>
-      <button
-        class="submit"
-        type="submit"
-        [disabled]="contactForm().submitting()"
-        [attr.aria-busy]="contactForm().submitting() ? true : null"
-      >
-        @if (contactForm().submitting()) {
-          <app-icon class="spinner" name="spinner" />
-          <span i18n="@@contactSending">Envoi…</span>
-        } @else {
-          <app-icon name="send" />
-          <span i18n="@@contactSend">Envoyer</span>
         }
-      </button>
-      @if (sent()) {
-        <p role="status" i18n="@@contactSent">Votre message a été envoyé.</p>
+      </div>
+    </div>
+    <div>
+      <label for="contact-message" i18n="@@contactMessage">Message</label>
+      <textarea
+        id="contact-message"
+        rows="5"
+        [formField]="contactForm.message"
+        [attr.aria-invalid]="
+          contactForm.message().touched() && contactForm.message().invalid() ? true : null
+        "
+        [attr.aria-describedby]="
+          contactForm.message().touched() && contactForm.message().invalid()
+            ? 'contact-message-error'
+            : null
+        "
+      ></textarea>
+      <div id="contact-message-error">
+        @if (contactForm.message().touched()) {
+          @for (error of contactForm.message().errors(); track error.kind) {
+            <p aria-live="polite">
+              <app-icon name="alert" />
+              {{ error.message }}
+            </p>
+          }
+        }
+      </div>
+    </div>
+    <button
+      class="submit"
+      type="submit"
+      [disabled]="contactForm().submitting()"
+      [attr.aria-busy]="contactForm().submitting() ? true : null"
+    >
+      @if (contactForm().submitting()) {
+        <app-icon class="spinner" name="spinner" />
+        <span i18n="@@contactSending">Envoi…</span>
+      } @else {
+        <app-icon name="send" />
+        <span i18n="@@contactSend">Envoyer</span>
       }
-      @if (sendFailed()) {
-        <p role="alert" i18n="@@contactSendFailed">Le message n'a pas pu être envoyé. Réessayez.</p>
-      }
-    </form>
-  </div>
+    </button>
+    @if (sent()) {
+      <p class="alert success" role="status">
+        <app-icon name="check" />
+        <span i18n="@@contactSent">Votre message a été envoyé.</span>
+      </p>
+    }
+    @if (sendFailed()) {
+      <p class="alert danger" role="alert">
+        <app-icon name="alert" />
+        <span i18n="@@contactSendFailed">Le message n'a pas pu être envoyé. Réessayez.</span>
+      </p>
+    }
+  </form>
 </section>
