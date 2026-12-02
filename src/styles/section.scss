@@ -1,0 +1,50 @@
+@use 'mixins' as *;
+
+/*
+ * Editorial two-column section: title and lead in a fixed-width column that
+ * stays in view, content flexing beside it on large screens.
+ */
+.section {
+  display: grid;
+  gap: var(--space-8);
+  padding-block: var(--space-12);
+
+  @include screen($lg) {
+    grid-template-columns: 15rem minmax(0, 1fr);
+    column-gap: var(--space-16);
+    padding-block: var(--space-16);
+  }
+
+  > .intro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+
+    @include screen($lg) {
+      position: sticky;
+      top: calc(var(--header-height) + var(--space-8));
+      align-self: start;
+    }
+
+    h2 {
+      @include section-heading;
+    }
+
+    p {
+      margin: 0;
+      color: var(--color-text-muted);
+      font-size: var(--text-base);
+    }
+  }
+
+  > .body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+    min-width: 0;
+
+    @include screen($lg) {
+      padding-top: calc(var(--space-4) + 4px);
+    }
+  }
+}
