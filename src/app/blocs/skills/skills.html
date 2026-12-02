@@ -1,27 +1,30 @@
-<section class="skills reveal" id="skills">
-  <h2>
-    <app-icon name="grid" />
-    <span i18n="@@skillsTitle">Compétences</span>
-  </h2>
-  <p i18n="@@skillsIntro">Classées selon mon niveau de maîtrise.</p>
-  @for (group of groups; track group.title) {
-    <section class="group">
-      <h3>
-        <span>{{ group.title }}</span>
-        <span class="level" aria-hidden="true">
-          @for (step of maxLevel; track step) {
-            <span [class.on]="step <= group.level"></span>
+<section class="section skills reveal" id="skills">
+  <header class="intro">
+    <h2 i18n="@@skillsTitle">Compétences</h2>
+    <p i18n="@@skillsIntro">Classées selon mon niveau de maîtrise.</p>
+  </header>
+  <div class="body">
+    @for (group of groups; track group.title) {
+      <section class="group" [attr.data-level]="group.level">
+        <h3>
+          <span>{{ group.title }}</span>
+          <span class="meter" aria-hidden="true">
+            @for (step of maxLevel; track step) {
+              <span [class.on]="step <= group.level"></span>
+            }
+          </span>
+        </h3>
+        <ul>
+          @for (skill of group.skills; track skill.name) {
+            <li>
+              @if (group.level >= featuredLevel) {
+                <app-icon [name]="skill.icon" />
+              }
+              <span>{{ skill.name }}</span>
+            </li>
           }
-        </span>
-      </h3>
-      <ul>
-        @for (skill of group.skills; track skill.name) {
-          <li>
-            <app-icon [name]="skill.icon" />
-            <span>{{ skill.name }}</span>
-          </li>
-        }
-      </ul>
-    </section>
-  }
+        </ul>
+      </section>
+    }
+  </div>
 </section>

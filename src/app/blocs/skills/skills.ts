@@ -21,6 +21,8 @@ interface SkillGroup {
 })
 export class Skills {
   protected readonly maxLevel = [1, 2, 3, 4, 5] as const;
+  /** Groups at or above this level are shown with icons; the others as plain text. */
+  protected readonly featuredLevel = 4;
 
   protected readonly groups: readonly SkillGroup[] = [
     {

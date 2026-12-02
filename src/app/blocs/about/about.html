@@ -1,57 +1,70 @@
-<section class="about reveal" id="about">
-  <h2>
-    <app-icon name="person" />
-    <span i18n="@@aboutTitle">À propos</span>
-  </h2>
-  <p class="intro" i18n="@@aboutBio">
-    Développeur fullstack TypeScript / Node.js, j'accompagne depuis plus de 4 ans des produits web
-    et mobiles hybrides, de la maquette jusqu'à la mise en production, back-end et base de données
-    compris. Angular reste ma spécialité.
-  </p>
-  <div class="layout">
-    <div class="card">
-      <p i18n="@@aboutUi">
-        Composants réutilisables, état géré avec les signals et une vraie attention à
-        l'accessibilité
-      </p>
-      <p i18n="@@aboutApi">
-        API et microservices Node.js (Nest.js, Express) aux contrats calqués sur les besoins du
-        front
-      </p>
-      <p i18n="@@aboutStructure">
-        Schémas de données et architectures prévus pour évoluer sans réécriture
-      </p>
-      <p i18n="@@aboutAi">
-        IA utilisée au quotidien pour accélérer, avec une relecture systématique du code généré
-      </p>
-      <h3>
-        <app-icon name="graduation" />
-        <span i18n="@@educationTitle">Formation</span>
-      </h3>
-      <ol>
+<section class="section about reveal" id="about">
+  <header class="intro">
+    <h2 i18n="@@aboutTitle">À propos</h2>
+  </header>
+  <div class="body">
+    <p class="lead" i18n="@@aboutBio">
+      Développeur fullstack TypeScript / Node.js, j'accompagne depuis plus de 4 ans des produits web
+      et mobiles hybrides, de la maquette jusqu'à la mise en production, back-end et base de données
+      compris. Angular reste ma spécialité.
+    </p>
+    <ul class="strengths">
+      <li>
+        <app-icon name="check" />
+        <span i18n="@@aboutUi">
+          Composants réutilisables, état géré avec les signals et une vraie attention à
+          l'accessibilité
+        </span>
+      </li>
+      <li>
+        <app-icon name="check" />
+        <span i18n="@@aboutApi">
+          API et microservices Node.js (Nest.js, Express) aux contrats calqués sur les besoins du
+          front
+        </span>
+      </li>
+      <li>
+        <app-icon name="check" />
+        <span i18n="@@aboutStructure">
+          Schémas de données et architectures prévus pour évoluer sans réécriture
+        </span>
+      </li>
+      <li>
+        <app-icon name="check" />
+        <span i18n="@@aboutAi">
+          IA utilisée au quotidien pour accélérer, avec une relecture systématique du code généré
+        </span>
+      </li>
+    </ul>
+    <section class="group">
+      <h3 i18n="@@educationTitle">Formation</h3>
+      <ol class="education">
         <li>
-          <h4 i18n="@@educationMaster">Master professionnel en génie logiciel</h4>
-          <p>École Nationale d'Informatique (ENI) Fianarantsoa</p>
-          <p class="period">2019-2022</p>
+          <div>
+            <h4 i18n="@@educationMaster">Master professionnel en génie logiciel</h4>
+            <p>École Nationale d'Informatique (ENI) Fianarantsoa</p>
+          </div>
+          <p class="period">2019 – 2022</p>
         </li>
         <li>
-          <h4 i18n="@@educationBachelor">Licence professionnelle en génie logiciel</h4>
-          <p>École Nationale d'Informatique (ENI) Fianarantsoa</p>
-          <p class="period">2016-2019</p>
+          <div>
+            <h4 i18n="@@educationBachelor">Licence professionnelle en génie logiciel</h4>
+            <p>École Nationale d'Informatique (ENI) Fianarantsoa</p>
+          </div>
+          <p class="period">2016 – 2019</p>
         </li>
         <li>
-          <h4 i18n="@@educationBaccalaureat">Baccalauréat série C, mention très bien</h4>
-          <p>Collège Saint François Xavier Fianarantsoa</p>
-          <p class="period">2015-2016</p>
+          <div>
+            <h4 i18n="@@educationBaccalaureat">Baccalauréat série C, mention très bien</h4>
+            <p>Collège Saint François Xavier Fianarantsoa</p>
+          </div>
+          <p class="period">2015 – 2016</p>
         </li>
       </ol>
-    </div>
-    <aside class="card">
-      <h3>
-        <app-icon name="globe" />
-        <span i18n="@@languagesTitle">Langues</span>
-      </h3>
-      <ul>
+    </section>
+    <section class="group">
+      <h3 i18n="@@languagesTitle">Langues</h3>
+      <ul class="languages">
         <li>
           <span i18n="@@languageFrench">Français</span>
           <span i18n="@@languageProfessional">Niveau professionnel</span>
@@ -65,6 +78,6 @@
           <span i18n="@@languageNative">Langue maternelle</span>
         </li>
       </ul>
-    </aside>
+    </section>
   </div>
 </section>

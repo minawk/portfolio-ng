@@ -1,42 +1,42 @@
 @use 'mixins' as *;
 
 .skills {
-  @include section;
-  gap: 1.5rem;
-
-  > p {
-    margin: 0;
-    color: var(--color-text-muted);
+  > .body {
+    gap: var(--space-8);
   }
 
   .group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-    width: 100%;
+    display: grid;
+    gap: var(--space-3);
+
+    @include screen($sm) {
+      grid-template-columns: 10rem minmax(0, 1fr);
+      column-gap: var(--space-8);
+    }
+
+    + .group {
+      padding-top: var(--space-8);
+      border-top: 1px solid var(--color-border);
+    }
   }
 
   h3 {
+    @include eyebrow;
     display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    margin: 0;
-    color: var(--color-text-muted);
-    font-size: 0.8125rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    flex-direction: column;
+    gap: var(--space-2);
   }
 
-  .level {
+  /* Decorative: the level is already spelled out by the title next to it. */
+  .meter {
     display: inline-flex;
-    gap: 0.25rem;
+    gap: 3px;
 
     span {
-      width: 0.5rem;
-      height: 0.5rem;
-      border: 1px solid var(--color-accent);
-      border-radius: 50%;
+      width: 0.875rem;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--color-border);
 
       &.on {
         background: var(--color-accent);
@@ -45,37 +45,62 @@
   }
 
   ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
     margin: 0;
     padding: 0;
     list-style: none;
   }
 
   li {
-    display: inline-flex;
+    display: flex;
     align-items: center;
-    gap: 0.5rem;
-    min-height: 2.75rem;
-    padding: 0.35rem 0.85rem;
-    border: 1px solid color-mix(in srgb, var(--color-text) 12%, transparent);
-    border-radius: var(--radius-xs);
-    background: var(--color-surface);
-    font-weight: 600;
-    transition:
-      background-color 0.15s ease,
-      border-color 0.15s ease;
+    gap: var(--space-2);
+  }
 
-    app-icon {
-      width: 1.25rem;
-      height: 1.25rem;
-      color: var(--color-accent);
+  app-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: var(--color-text-subtle);
+  }
+
+  /* The deeper the mastery, the more visual weight: emphasis through hierarchy, not decoration. */
+  [data-level='5'],
+  [data-level='4'] {
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+      gap: var(--space-3) var(--space-6);
+    }
+  }
+
+  [data-level='5'] {
+    li {
+      font-weight: var(--weight-bold);
+    }
+  }
+
+  [data-level='4'] {
+    li {
+      font-size: var(--text-base);
+    }
+  }
+
+  [data-level='3'],
+  [data-level='2'],
+  [data-level='1'] {
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      color: var(--color-text-muted);
+      font-size: var(--text-base);
     }
 
-    &:hover {
-      border-color: var(--color-secondary);
-      background: color-mix(in srgb, var(--color-secondary) 35%, var(--color-surface));
+    li {
+      gap: 0;
+    }
+
+    li + li::before {
+      content: '·' / '';
+      margin: 0 var(--space-2);
     }
   }
 }
