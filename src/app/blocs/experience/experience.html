@@ -1,54 +1,53 @@
-<section class="experience reveal" id="experience">
-  <h2>
-    <app-icon name="briefcase" />
-    <span i18n="@@experienceTitle">Expérience</span>
-  </h2>
-  <ol>
+<section class="section experience reveal" id="experience">
+  <header class="intro">
+    <h2 i18n="@@experienceTitle">Expérience</h2>
+  </header>
+  <ol class="body">
     <li>
-      <div class="heading">
-        <h3 i18n="@@experienceNeoshoreFullstackTitle">
-          Développeur fullstack chez Neoshore Madagascar
+      <time class="period" i18n="@@experienceNeoshoreFullstackPeriod">Depuis janvier 2024</time>
+      <div class="content">
+        <h3>
+          <span class="role" i18n="@@experienceNeoshoreFullstackRole">Développeur fullstack</span>
+          <span class="separator">, </span>
+          <span class="company">Neoshore Madagascar</span>
         </h3>
-        <time i18n="@@experienceNeoshoreFullstackPeriod">Depuis janvier 2024</time>
-      </div>
-      <ul class="duties">
-        <li i18n="@@experienceNeoshoreFullstackPro">
-          Développement d'Ooviiz Pro (Angular, RxJS), l'application de planning des employeurs, sur
-          une plateforme qui compte jusqu'à 500 utilisateurs
-        </li>
-        <li i18n="@@experienceNeoshoreFullstackAssistant">
-          Assistant IA conversationnel dans Ooviiz Pro : créer un projet, ajouter des missions ou
-          vérifier qui est disponible, simplement en le demandant (« Y a-t-il un cameraman libre
-          lundi prochain ? »)
-        </li>
-        <li i18n="@@experienceNeoshoreFullstackServices">
-          Microservices Node.js et Python partagés par Ooviiz et TheGreenShot : serveur temps réel
-          Socket.io, documents PDF et Excel (conversion, fusion, remplissage de modèles), signature
-          électronique de documents, envoi de SMS et d'e-mails, déclarations DPAE et Dimona
-        </li>
-        <li i18n="@@experienceNeoshoreFullstackAuth">
-          Bibliothèque d'authentification Keycloak partagée par l'ensemble des services
-        </li>
-        <li i18n="@@experienceNeoshoreFullstackTasks">
-          Pour TheGreenShot, maison mère d'Ooviiz : microservice Nest.js qui exécute des tâches IA
-          en parallèle sur plusieurs instances, avec RabbitMQ, Redis, MySQL et AWS S3, suivi de
-          chaque tâche et reprise automatique après un crash
-        </li>
-        <li i18n="@@experienceNeoshoreFullstackUpgrade">
-          Passage d'Angular 17 à 21, avec adoption des composants standalone, des signals et du
-          nouveau contrôle de flux
-        </li>
-        <li i18n="@@experienceNeoshoreFullstackDatabase">
-          Modélisation des bases MySQL et optimisation des requêtes
-        </li>
-        <li i18n="@@experienceNeoshoreFullstackReview">
-          Revues de code, correction de bugs et documentation technique, dans une équipe de 3
-          développeurs, 1 testeur et 1 chef de projet
-        </li>
-      </ul>
-      <div class="technologies">
-        <p i18n="@@experienceTechnologies">Technologies</p>
-        <ul>
+        <ul class="duties">
+          <li i18n="@@experienceNeoshoreFullstackPro">
+            Développement d'Ooviiz Pro (Angular, RxJS), l'application de planning des employeurs,
+            sur une plateforme qui compte jusqu'à 500 utilisateurs
+          </li>
+          <li i18n="@@experienceNeoshoreFullstackAssistant">
+            Assistant IA conversationnel dans Ooviiz Pro : créer un projet, ajouter des missions ou
+            vérifier qui est disponible, simplement en le demandant (« Y a-t-il un cameraman libre
+            lundi prochain ? »)
+          </li>
+          <li i18n="@@experienceNeoshoreFullstackServices">
+            Microservices Node.js et Python partagés par Ooviiz et TheGreenShot : serveur temps réel
+            Socket.io, documents PDF et Excel (conversion, fusion, remplissage de modèles),
+            signature électronique de documents, envoi de SMS et d'e-mails, déclarations DPAE et
+            Dimona
+          </li>
+          <li i18n="@@experienceNeoshoreFullstackAuth">
+            Bibliothèque d'authentification Keycloak partagée par l'ensemble des services
+          </li>
+          <li i18n="@@experienceNeoshoreFullstackTasks">
+            Pour TheGreenShot, maison mère d'Ooviiz : microservice Nest.js qui exécute des tâches IA
+            en parallèle sur plusieurs instances, avec RabbitMQ, Redis, MySQL et AWS S3, suivi de
+            chaque tâche et reprise automatique après un crash
+          </li>
+          <li i18n="@@experienceNeoshoreFullstackUpgrade">
+            Passage d'Angular 17 à 21, avec adoption des composants standalone, des signals et du
+            nouveau contrôle de flux
+          </li>
+          <li i18n="@@experienceNeoshoreFullstackDatabase">
+            Modélisation des bases MySQL et optimisation des requêtes
+          </li>
+          <li i18n="@@experienceNeoshoreFullstackReview">
+            Revues de code, correction de bugs et documentation technique, dans une équipe de 3
+            développeurs, 1 testeur et 1 chef de projet
+          </li>
+        </ul>
+        <ul class="stack">
           <li>Angular 17-21</li>
           <li>RxJS</li>
           <li>Vue.js</li>
@@ -63,106 +62,134 @@
           <li>Socket.io</li>
           <li>AWS S3</li>
         </ul>
+        <ul class="links">
+          <li>
+            <a href="https://pro.ooviiz.com" target="_blank">
+              pro.ooviiz.com
+              <app-icon name="arrow-up-right" />
+            </a>
+          </li>
+          <li>
+            <a href="https://thegreenshot.io" target="_blank">
+              thegreenshot.io
+              <app-icon name="arrow-up-right" />
+            </a>
+          </li>
+        </ul>
       </div>
-      <p class="references">
-        <span i18n="@@experienceReferences">Références :</span>
-        <a href="https://pro.ooviiz.com" target="_blank">pro.ooviiz.com</a>
-        <a href="https://thegreenshot.io" target="_blank">thegreenshot.io</a>
-      </p>
     </li>
     <li>
-      <div class="heading">
-        <h3 i18n="@@experienceNeoshoreFrontendTitle">
-          Développeur frontend Angular/Ionic chez Neoshore Madagascar
+      <time class="period" i18n="@@experienceNeoshoreFrontendPeriod">Juin 2023 - Janvier 2024</time>
+      <div class="content">
+        <h3>
+          <span class="role" i18n="@@experienceNeoshoreFrontendRole"
+            >Développeur frontend Angular/Ionic</span
+          >
+          <span class="separator">, </span>
+          <span class="company">Neoshore Madagascar</span>
         </h3>
-        <time i18n="@@experienceNeoshoreFrontendPeriod">Juin 2023 - Janvier 2024</time>
-      </div>
-      <ul class="duties">
-        <li i18n="@@experienceNeoshoreFrontendApp">
-          Ooviiz App, l'outil de planning des employés, en version hybride web et mobile avec Ionic
-          et Capacitor
-        </li>
-        <li i18n="@@experienceNeoshoreFrontendMigration">
-          Portage de l'application d'Angular vers Vue.js
-        </li>
-        <li i18n="@@experienceNeoshoreFrontendUi">
-          Intégration des maquettes en écrans responsives et accessibles
-        </li>
-        <li i18n="@@experienceNeoshoreFrontendMobile">
-          Branchement des fonctionnalités natives et mise en ligne sur les stores Android et iOS
-        </li>
-        <li i18n="@@experienceNeoshoreFrontendUpgrade">Mise à jour d'Angular 14 vers 17</li>
-      </ul>
-      <div class="technologies">
-        <p i18n="@@experienceTechnologies">Technologies</p>
-        <ul>
+        <ul class="duties">
+          <li i18n="@@experienceNeoshoreFrontendApp">
+            Ooviiz App, l'outil de planning des employés, en version hybride web et mobile avec
+            Ionic et Capacitor
+          </li>
+          <li i18n="@@experienceNeoshoreFrontendMigration">
+            Portage de l'application d'Angular vers Vue.js
+          </li>
+          <li i18n="@@experienceNeoshoreFrontendUi">
+            Intégration des maquettes en écrans responsives et accessibles
+          </li>
+          <li i18n="@@experienceNeoshoreFrontendMobile">
+            Branchement des fonctionnalités natives et mise en ligne sur les stores Android et iOS
+          </li>
+          <li i18n="@@experienceNeoshoreFrontendUpgrade">Mise à jour d'Angular 14 vers 17</li>
+        </ul>
+        <ul class="stack">
           <li>Angular 14-17</li>
           <li>Vue.js</li>
           <li>Ionic</li>
           <li>Capacitor</li>
           <li>HTML/CSS</li>
         </ul>
+        <ul class="links">
+          <li>
+            <a href="https://app.ooviiz.com" target="_blank">
+              app.ooviiz.com
+              <app-icon name="arrow-up-right" />
+            </a>
+          </li>
+          <li>
+            <a href="https://play.google.com/store/apps/details?id=com.ooviiz.app" target="_blank">
+              Google Play
+              <app-icon name="arrow-up-right" />
+            </a>
+          </li>
+          <li>
+            <a href="https://apps.apple.com/app/ooviiz/id1452784766" target="_blank">
+              App Store
+              <app-icon name="arrow-up-right" />
+            </a>
+          </li>
+        </ul>
       </div>
-      <p class="references">
-        <span i18n="@@experienceReferences">Références :</span>
-        <a href="https://app.ooviiz.com" target="_blank">app.ooviiz.com</a>
-        <a href="https://play.google.com/store/apps/details?id=com.ooviiz.app" target="_blank">
-          Google Play
-        </a>
-        <a href="https://apps.apple.com/app/ooviiz/id1452784766" target="_blank">App Store</a>
-      </p>
     </li>
     <li>
-      <div class="heading">
-        <h3 i18n="@@experienceSferTitle">
-          Développeur fullstack Angular/Nest.js chez SFER / FINAMAD, Madagascar
+      <time class="period" i18n="@@experienceSferPeriod">Juin 2022 - Juin 2023</time>
+      <div class="content">
+        <h3>
+          <span class="role" i18n="@@experienceSferRole"
+            >Développeur fullstack Angular/Nest.js</span
+          >
+          <span class="separator">, </span>
+          <span class="company">SFER / FINAMAD, Madagascar</span>
         </h3>
-        <time i18n="@@experienceSferPeriod">Juin 2022 - Juin 2023</time>
-      </div>
-      <ul class="duties">
-        <li i18n="@@experienceSferSales">
-          Plateforme de vente en ligne de produits photovoltaïques
-        </li>
-        <li i18n="@@experienceSferApi">Écriture des API REST sous Nest.js</li>
-        <li i18n="@@experienceSferDatabase">Structuration des données entre MySQL et MongoDB</li>
-        <li i18n="@@experienceSferDocker">
-          Environnements de développement et de déploiement conteneurisés avec Docker
-        </li>
-      </ul>
-      <div class="technologies">
-        <p i18n="@@experienceTechnologies">Technologies</p>
-        <ul>
+        <ul class="duties">
+          <li i18n="@@experienceSferSales">
+            Plateforme de vente en ligne de produits photovoltaïques
+          </li>
+          <li i18n="@@experienceSferApi">Écriture des API REST sous Nest.js</li>
+          <li i18n="@@experienceSferDatabase">Structuration des données entre MySQL et MongoDB</li>
+          <li i18n="@@experienceSferDocker">
+            Environnements de développement et de déploiement conteneurisés avec Docker
+          </li>
+        </ul>
+        <ul class="stack">
           <li>Angular 12</li>
           <li>Nest.js</li>
           <li>MySQL</li>
           <li>MongoDB</li>
           <li>Docker</li>
         </ul>
+        <ul class="links">
+          <li>
+            <a href="https://solardropshipping.com/" target="_blank">
+              solardropshipping.com
+              <app-icon name="arrow-up-right" />
+            </a>
+          </li>
+        </ul>
       </div>
-      <p class="references">
-        <span i18n="@@experienceReferences">Références :</span>
-        <a href="https://solardropshipping.com/" target="_blank"> solardropshipping.com </a>
-      </p>
     </li>
-    <li>
-      <div class="heading">
-        <h3 i18n="@@experienceIngenosyaTitle">
-          Stagiaire développeur mobile Ionic chez Ingenosya, Madagascar
+    <li class="minor">
+      <time class="period" i18n="@@experienceIngenosyaPeriod">Novembre 2019 - Avril 2020</time>
+      <div class="content">
+        <h3>
+          <span class="role" i18n="@@experienceIngenosyaRole"
+            >Stagiaire développeur mobile Ionic</span
+          >
+          <span class="separator">, </span>
+          <span class="company">Ingenosya, Madagascar</span>
         </h3>
-        <time i18n="@@experienceIngenosyaPeriod">Novembre 2019 - Avril 2020</time>
-      </div>
-      <ul class="duties">
-        <li i18n="@@experienceIngenosyaApp">
-          Application mobile Ionic / Angular pour la gestion d'une station-service
-        </li>
-        <li i18n="@@experienceIngenosyaNative">
-          Plugins Cordova pour exploiter les capacités natives d'Android
-        </li>
-        <li i18n="@@experienceIngenosyaTests">Tests et débogage sur appareils Android</li>
-      </ul>
-      <div class="technologies">
-        <p i18n="@@experienceTechnologies">Technologies</p>
-        <ul>
+        <ul class="duties">
+          <li i18n="@@experienceIngenosyaApp">
+            Application mobile Ionic / Angular pour la gestion d'une station-service
+          </li>
+          <li i18n="@@experienceIngenosyaNative">
+            Plugins Cordova pour exploiter les capacités natives d'Android
+          </li>
+          <li i18n="@@experienceIngenosyaTests">Tests et débogage sur appareils Android</li>
+        </ul>
+        <ul class="stack">
           <li>Angular 8</li>
           <li>Ionic</li>
           <li>Cordova</li>
@@ -170,25 +197,24 @@
         </ul>
       </div>
     </li>
-    <li>
-      <div class="heading">
-        <h3 i18n="@@experienceBionexxTitle">
-          Stagiaire développeur chez Bionexx Fianarantsoa, Madagascar
+    <li class="minor">
+      <time class="period" i18n="@@experienceBionexxPeriod">Novembre 2018 - Janvier 2019</time>
+      <div class="content">
+        <h3>
+          <span class="role" i18n="@@experienceBionexxRole">Stagiaire développeur</span>
+          <span class="separator">, </span>
+          <span class="company">Bionexx Fianarantsoa, Madagascar</span>
         </h3>
-        <time i18n="@@experienceBionexxPeriod">Novembre 2018 - Janvier 2019</time>
-      </div>
-      <ul class="duties">
-        <li i18n="@@experienceBionexxApp">
-          Outil de suivi des stocks disponible sur le web et sur mobile
-        </li>
-        <li i18n="@@experienceBionexxApi">Back-end : API Node.js adossée à une base MySQL</li>
-        <li i18n="@@experienceBionexxUi">
-          Front-end : interface Vue.js côté web, React Native côté mobile
-        </li>
-      </ul>
-      <div class="technologies">
-        <p i18n="@@experienceTechnologies">Technologies</p>
-        <ul>
+        <ul class="duties">
+          <li i18n="@@experienceBionexxApp">
+            Outil de suivi des stocks disponible sur le web et sur mobile
+          </li>
+          <li i18n="@@experienceBionexxApi">Back-end : API Node.js adossée à une base MySQL</li>
+          <li i18n="@@experienceBionexxUi">
+            Front-end : interface Vue.js côté web, React Native côté mobile
+          </li>
+        </ul>
+        <ul class="stack">
           <li>Node.js</li>
           <li>MySQL</li>
           <li>Vue.js</li>

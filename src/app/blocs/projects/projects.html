@@ -1,63 +1,26 @@
-<section class="projects reveal" id="projects">
-  <h2>
-    <app-icon name="folder" />
-    <span i18n="@@projectsTitle">Projets</span>
-  </h2>
-  <h3 i18n="@@projectsClientTitle">Projets clients</h3>
-  <ul class="clients">
-    <li>
-      <article>
-        <p>Neoshore Madagascar</p>
-        <h4 i18n="@@projectPlanningWeb">Logiciel de planning en ligne</h4>
-        <p>
-          <a href="https://pro.ooviiz.com" target="_blank">pro.ooviiz.com</a>,
-          <a href="https://thegreenshot.io" target="_blank">thegreenshot.io</a>
-        </p>
-      </article>
-    </li>
-    <li>
-      <article>
-        <p>Neoshore Madagascar</p>
-        <h4 i18n="@@projectPlanningHybrid">Planning mobile en version hybride</h4>
-        <p>
-          <a href="https://app.ooviiz.com" target="_blank">app.ooviiz.com</a>,
-          <a href="https://play.google.com/store/apps/details?id=com.ooviiz.app" target="_blank"
-            >Google Play</a
-          >,
-          <a href="https://apps.apple.com/app/ooviiz/id1452784766" target="_blank">App Store</a>
-        </p>
-      </article>
-    </li>
-    <li>
-      <article>
-        <p>SFER / FINAMAD</p>
-        <h4 i18n="@@projectPhotovoltaic">Boutique en ligne de matériel solaire</h4>
-        <p>
-          <a href="https://solardropshipping.com/" target="_blank">solardropshipping.com</a>
-        </p>
-      </article>
-    </li>
-    <li>
-      <article>
-        <p>Ingenosya</p>
-        <h4 i18n="@@projectGasStation">Gestion de station-service sur mobile</h4>
-      </article>
-    </li>
-    <li>
-      <article>
-        <p>Bionexx Fianarantsoa</p>
-        <h4 i18n="@@projectStock">Suivi de stock sur le web et le mobile</h4>
-      </article>
-    </li>
-  </ul>
-  <h3 i18n="@@projectsPersonalTitle">Projets personnels</h3>
-  <ul class="personal">
+<section class="section projects reveal" id="projects">
+  <header class="intro">
+    <h2 i18n="@@projectsPersonalTitle">Projets personnels</h2>
+  </header>
+  <ul class="body">
     @for (project of personalProjects; track project.href) {
       <li>
-        <a [href]="project.href" target="_blank">
-          <img [ngSrc]="project.image" [width]="project.width" [height]="project.height" alt="" />
-          {{ project.title }}
-        </a>
+        <article>
+          <img
+            [ngSrc]="project.image"
+            [width]="project.width"
+            [height]="project.height"
+            [style.object-position]="project.focus"
+            alt=""
+          />
+          <h3>
+            <a [href]="project.href" target="_blank">
+              {{ project.title }}
+              <app-icon name="arrow-up-right" />
+            </a>
+          </h3>
+          <p>{{ project.description }}</p>
+        </article>
       </li>
     }
   </ul>

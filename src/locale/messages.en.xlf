@@ -27,7 +27,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/hero/hero.html</context>
-          <context context-type="linenumber">3,4</context>
+          <context context-type="linenumber">5,6</context>
         </context-group>
       </trans-unit>
       <trans-unit id="aboutTitle" datatype="html">
@@ -35,7 +35,7 @@
         <target>About</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">4,6</context>
+          <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
       <trans-unit id="aboutBio" datatype="html">
@@ -43,7 +43,7 @@
         <target>Fullstack TypeScript / Node.js developer, I have spent more than 4 years helping build web and hybrid mobile products, from mockup to production, back end and database included. Angular remains my specialty.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">7,11</context>
+          <context context-type="linenumber">5,8</context>
         </context-group>
       </trans-unit>
       <trans-unit id="aboutUi" datatype="html">
@@ -51,7 +51,7 @@
         <target>Reusable components, signal-based state and real care for accessibility</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">14,16</context>
+          <context context-type="linenumber">15,17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="aboutApi" datatype="html">
@@ -59,7 +59,7 @@
         <target>Node.js APIs and microservices (Nest.js, Express) with contracts shaped around the front end's needs</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">18,20</context>
+          <context context-type="linenumber">22,24</context>
         </context-group>
       </trans-unit>
       <trans-unit id="aboutStructure" datatype="html">
@@ -67,7 +67,7 @@
         <target>Data schemas and architectures that can grow without a rewrite</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">22,24</context>
+          <context context-type="linenumber">29,31</context>
         </context-group>
       </trans-unit>
       <trans-unit id="aboutAi" datatype="html">
@@ -75,7 +75,7 @@
         <target>AI tools used daily to speed things up, with every generated line reviewed</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">25,27</context>
+          <context context-type="linenumber">35,36</context>
         </context-group>
       </trans-unit>
       <trans-unit id="educationTitle" datatype="html">
@@ -83,7 +83,7 @@
         <target>Education</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">29,31</context>
+          <context context-type="linenumber">40,41</context>
         </context-group>
       </trans-unit>
       <trans-unit id="educationMaster" datatype="html">
@@ -91,7 +91,7 @@
         <target>Professional master&apos;s degree in software engineering</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">33,34</context>
+          <context context-type="linenumber">44,45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="educationBachelor" datatype="html">
@@ -99,7 +99,7 @@
         <target>Professional bachelor&apos;s degree in software engineering</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">38,39</context>
+          <context context-type="linenumber">51,52</context>
         </context-group>
       </trans-unit>
       <trans-unit id="educationBaccalaureat" datatype="html">
@@ -107,7 +107,7 @@
         <target>Baccalauréat, series C, highest honours</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">43,44</context>
+          <context context-type="linenumber">58,59</context>
         </context-group>
       </trans-unit>
       <trans-unit id="languagesTitle" datatype="html">
@@ -115,7 +115,7 @@
         <target>Languages</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">52,54</context>
+          <context context-type="linenumber">66,67</context>
         </context-group>
       </trans-unit>
       <trans-unit id="languageFrench" datatype="html">
@@ -123,7 +123,7 @@
         <target>French</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">56,57</context>
+          <context context-type="linenumber">69,70</context>
         </context-group>
       </trans-unit>
       <trans-unit id="languageProfessional" datatype="html">
@@ -131,11 +131,11 @@
         <target>Professional level</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">57,60</context>
+          <context context-type="linenumber">70,73</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">61,64</context>
+          <context context-type="linenumber">74,77</context>
         </context-group>
       </trans-unit>
       <trans-unit id="languageEnglish" datatype="html">
@@ -143,7 +143,7 @@
         <target>English</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">60,61</context>
+          <context context-type="linenumber">73,74</context>
         </context-group>
       </trans-unit>
       <trans-unit id="languageMalagasy" datatype="html">
@@ -151,7 +151,7 @@
         <target>Malagasy</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">64,65</context>
+          <context context-type="linenumber">77,78</context>
         </context-group>
       </trans-unit>
       <trans-unit id="languageNative" datatype="html">
@@ -159,7 +159,7 @@
         <target>Native language</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/about/about.html</context>
-          <context context-type="linenumber">65,67</context>
+          <context context-type="linenumber">78,80</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactTitle" datatype="html">
@@ -167,7 +167,7 @@
         <target>Contact</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">4,6</context>
+          <context context-type="linenumber">9,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactLead" datatype="html">
@@ -175,7 +175,7 @@
         <target>A project, an opportunity or a mission: write to me.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">6,7</context>
+          <context context-type="linenumber">10,11</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactEmail" datatype="html">
@@ -183,11 +183,11 @@
         <target>Email</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">15,16</context>
+          <context context-type="linenumber">17,18</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">114,116</context>
+          <context context-type="linenumber">119,121</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactCopyEmail" datatype="html">
@@ -195,24 +195,12 @@
         <target>Copy the email address</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">22,23</context>
+          <context context-type="linenumber">24,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactCopied" datatype="html">
         <source>Copié</source>
         <target>Copied</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">27,28</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">50,51</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="contactCopy" datatype="html">
-        <source>Copier</source>
-        <target>Copy</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
           <context context-type="linenumber">29,31</context>
@@ -222,12 +210,24 @@
           <context context-type="linenumber">52,54</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="contactCopy" datatype="html">
+        <source>Copier</source>
+        <target>Copy</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
+          <context context-type="linenumber">31,33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
+          <context context-type="linenumber">54,56</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="contactPhone" datatype="html">
         <source>Téléphone</source>
         <target>Phone</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">38,39</context>
+          <context context-type="linenumber">40,41</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactCopyPhone" datatype="html">
@@ -235,7 +235,7 @@
         <target>Copy the phone number</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">45,46</context>
+          <context context-type="linenumber">47,48</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactPlace" datatype="html">
@@ -243,7 +243,7 @@
         <target>Location</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">61,62</context>
+          <context context-type="linenumber">63,64</context>
         </context-group>
       </trans-unit>
       <trans-unit id="aboutLocation" datatype="html">
@@ -251,7 +251,7 @@
         <target>Antananarivo, Madagascar</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">62,64</context>
+          <context context-type="linenumber">64,66</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactName" datatype="html">
@@ -259,7 +259,7 @@
         <target>Name</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">90,92</context>
+          <context context-type="linenumber">92,94</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactSubject" datatype="html">
@@ -267,7 +267,7 @@
         <target>Subject</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">139,141</context>
+          <context context-type="linenumber">147,149</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactMessage" datatype="html">
@@ -275,7 +275,7 @@
         <target>Message</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">163,165</context>
+          <context context-type="linenumber">174,176</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactSending" datatype="html">
@@ -283,7 +283,7 @@
         <target>Sending…</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">193,195</context>
+          <context context-type="linenumber">207,209</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactSend" datatype="html">
@@ -291,7 +291,7 @@
         <target>Send</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">196,198</context>
+          <context context-type="linenumber">210,212</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactSent" datatype="html">
@@ -299,7 +299,7 @@
         <target>Your message has been sent.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">200,202</context>
+          <context context-type="linenumber">216,219</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactSendFailed" datatype="html">
@@ -307,7 +307,7 @@
         <target>The message could not be sent. Try again.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/contact/contact.html</context>
-          <context context-type="linenumber">203,206</context>
+          <context context-type="linenumber">222,225</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contactNameRequired" datatype="html">
@@ -379,15 +379,7 @@
         <target>Experience</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">4,7</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="experienceNeoshoreFullstackTitle" datatype="html">
-        <source> Développeur fullstack chez Neoshore Madagascar </source>
-        <target>Fullstack developer at Neoshore Madagascar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">10,12</context>
+          <context context-type="linenumber">3,5</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFullstackPeriod" datatype="html">
@@ -395,7 +387,15 @@
         <target>Since January 2024</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">12,15</context>
+          <context context-type="linenumber">7,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="experienceNeoshoreFullstackRole" datatype="html">
+        <source>Développeur fullstack</source>
+        <target>Fullstack developer</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
+          <context context-type="linenumber">10,11</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFullstackPro" datatype="html">
@@ -411,7 +411,7 @@
         <target>Added a conversational AI assistant to Ooviiz Pro: users create projects, add missions or check who is available just by asking (“Is any cameraman free next Monday?”)</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">20,24</context>
+          <context context-type="linenumber">20,23</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFullstackServices" datatype="html">
@@ -427,7 +427,7 @@
         <target>Shared Keycloak authentication library used by every service</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">30,32</context>
+          <context context-type="linenumber">31,33</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFullstackTasks" datatype="html">
@@ -435,7 +435,7 @@
         <target>For TheGreenShot, Ooviiz&apos;s parent company: a Nest.js microservice that runs AI tasks in parallel across multiple instances, with RabbitMQ, Redis, MySQL and AWS S3, per-task tracking and automatic replay after a crash</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">33,37</context>
+          <context context-type="linenumber">34,37</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFullstackUpgrade" datatype="html">
@@ -443,7 +443,7 @@
         <target>Migrated the codebase from Angular 17 to 21, adopting standalone components, signals and the new control flow</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">38,41</context>
+          <context context-type="linenumber">39,42</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFullstackDatabase" datatype="html">
@@ -451,7 +451,7 @@
         <target>MySQL database modeling and query optimization</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">42,44</context>
+          <context context-type="linenumber">43,45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFullstackReview" datatype="html">
@@ -459,55 +459,7 @@
         <target>Reviewed code, fixed bugs and kept the technical documentation up to date in a team of 3 developers, a tester and a project manager</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">45,49</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="experienceTechnologies" datatype="html">
-        <source>Technologies</source>
-        <target>Technologies</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">50,52</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">97,99</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">133,135</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">164,166</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">190,192</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="experienceReferences" datatype="html">
-        <source>Références :</source>
-        <target>References:</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">68,69</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">107,108</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">143,144</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="experienceNeoshoreFrontendTitle" datatype="html">
-        <source> Développeur frontend Angular/Ionic chez Neoshore Madagascar </source>
-        <target>Frontend Angular/Ionic developer at Neoshore Madagascar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">76,78</context>
+          <context context-type="linenumber">46,49</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFrontendPeriod" datatype="html">
@@ -515,7 +467,15 @@
         <target>June 2023 - January 2024</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">78,81</context>
+          <context context-type="linenumber">82,84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="experienceNeoshoreFrontendRole" datatype="html">
+        <source>Développeur frontend Angular/Ionic</source>
+        <target>Frontend Angular/Ionic developer</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
+          <context context-type="linenumber">86,88</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFrontendApp" datatype="html">
@@ -523,7 +483,7 @@
         <target>Shipped Ooviiz App, the employee-side scheduling tool, as a hybrid web and mobile app with Ionic and Capacitor</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">82,85</context>
+          <context context-type="linenumber">93,96</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFrontendMigration" datatype="html">
@@ -531,7 +491,7 @@
         <target>Ported the application from Angular to Vue.js</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">86,88</context>
+          <context context-type="linenumber">97,99</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFrontendUi" datatype="html">
@@ -539,7 +499,7 @@
         <target>Turned mockups into responsive, accessible screens</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">89,91</context>
+          <context context-type="linenumber">100,102</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFrontendMobile" datatype="html">
@@ -547,7 +507,7 @@
         <target>Wired up native device features and released the apps on the Android and iOS stores</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">92,94</context>
+          <context context-type="linenumber">103,105</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceNeoshoreFrontendUpgrade" datatype="html">
@@ -555,15 +515,7 @@
         <target>Updated Angular from 14 to 17</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">94,96</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="experienceSferTitle" datatype="html">
-        <source> Développeur fullstack Angular/Nest.js chez SFER / FINAMAD, Madagascar </source>
-        <target>Fullstack Angular/Nest.js developer at SFER / FINAMAD, Madagascar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">118,120</context>
+          <context context-type="linenumber">105,108</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceSferPeriod" datatype="html">
@@ -571,7 +523,15 @@
         <target>June 2022 - June 2023</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">120,122</context>
+          <context context-type="linenumber">137,138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="experienceSferRole" datatype="html">
+        <source>Développeur fullstack Angular/Nest.js</source>
+        <target>Fullstack Angular/Nest.js developer</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
+          <context context-type="linenumber">141,143</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceSferSales" datatype="html">
@@ -579,7 +539,7 @@
         <target>Developed an online store for photovoltaic products</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">124,126</context>
+          <context context-type="linenumber">148,150</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceSferApi" datatype="html">
@@ -587,7 +547,7 @@
         <target>Wrote the REST APIs in Nest.js</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">126,127</context>
+          <context context-type="linenumber">150,151</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceSferDatabase" datatype="html">
@@ -595,7 +555,7 @@
         <target>Structured the data across MySQL and MongoDB</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">127,128</context>
+          <context context-type="linenumber">151,152</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceSferDocker" datatype="html">
@@ -603,15 +563,7 @@
         <target>Containerized the development and deployment environments with Docker</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">129,131</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="experienceIngenosyaTitle" datatype="html">
-        <source> Stagiaire développeur mobile Ionic chez Ingenosya, Madagascar </source>
-        <target>Mobile Ionic developer intern at Ingenosya, Madagascar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">150,152</context>
+          <context context-type="linenumber">153,155</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceIngenosyaPeriod" datatype="html">
@@ -619,7 +571,15 @@
         <target>November 2019 - April 2020</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">152,154</context>
+          <context context-type="linenumber">174,176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="experienceIngenosyaRole" datatype="html">
+        <source>Stagiaire développeur mobile Ionic</source>
+        <target>Mobile Ionic developer intern</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
+          <context context-type="linenumber">178,180</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceIngenosyaApp" datatype="html">
@@ -627,7 +587,7 @@
         <target>Created an Ionic / Angular mobile app for running a gas station</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">156,158</context>
+          <context context-type="linenumber">185,187</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceIngenosyaNative" datatype="html">
@@ -635,7 +595,7 @@
         <target>Added Cordova plugins to tap into native Android capabilities</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">159,161</context>
+          <context context-type="linenumber">188,190</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceIngenosyaTests" datatype="html">
@@ -643,15 +603,7 @@
         <target>Tested and debugged on Android devices</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">161,163</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="experienceBionexxTitle" datatype="html">
-        <source> Stagiaire développeur chez Bionexx Fianarantsoa, Madagascar </source>
-        <target>Developer intern at Bionexx Fianarantsoa, Madagascar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">176,178</context>
+          <context context-type="linenumber">190,192</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceBionexxPeriod" datatype="html">
@@ -659,7 +611,15 @@
         <target>November 2018 - January 2019</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">178,180</context>
+          <context context-type="linenumber">201,203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="experienceBionexxRole" datatype="html">
+        <source>Stagiaire développeur</source>
+        <target>Developer intern</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
+          <context context-type="linenumber">204,205</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceBionexxApp" datatype="html">
@@ -667,7 +627,7 @@
         <target>Delivered an inventory tracking tool for web and mobile</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">182,184</context>
+          <context context-type="linenumber">210,212</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceBionexxApi" datatype="html">
@@ -675,7 +635,7 @@
         <target>Set up a Node.js API on top of a MySQL database</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">184,185</context>
+          <context context-type="linenumber">212,213</context>
         </context-group>
       </trans-unit>
       <trans-unit id="experienceBionexxUi" datatype="html">
@@ -683,7 +643,7 @@
         <target>Coded the Vue.js web interface and the React Native mobile app</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/experience/experience.html</context>
-          <context context-type="linenumber">186,188</context>
+          <context context-type="linenumber">214,216</context>
         </context-group>
       </trans-unit>
       <trans-unit id="footerCredit" datatype="html">
@@ -691,7 +651,7 @@
         <target>© 2026 Benjamina Randrianasolo @minawk</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/footer/footer.html</context>
-          <context context-type="linenumber">3,6</context>
+          <context context-type="linenumber">4,7</context>
         </context-group>
       </trans-unit>
       <trans-unit id="githubTitle" datatype="html">
@@ -699,7 +659,7 @@
         <target>Latest repositories</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/github/github.html</context>
-          <context context-type="linenumber">5,7</context>
+          <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
       <trans-unit id="githubProfile" datatype="html">
@@ -707,7 +667,11 @@
         <target>View GitHub</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/github/github.html</context>
-          <context context-type="linenumber">9,12</context>
+          <context context-type="linenumber">5,6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/github/github.html</context>
+          <context context-type="linenumber">17,18</context>
         </context-group>
       </trans-unit>
       <trans-unit id="githubUnavailable" datatype="html">
@@ -715,15 +679,7 @@
         <target>The GitHub repositories are unavailable right now.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/github/github.html</context>
-          <context context-type="linenumber">13,14</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="githubRepository" datatype="html">
-        <source>Voir le dépôt</source>
-        <target>View repository</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/github/github.html</context>
-          <context context-type="linenumber">22,25</context>
+          <context context-type="linenumber">15,16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="primaryNavigation" datatype="html">
@@ -798,20 +754,12 @@
           <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="heroPortraitAlt" datatype="html">
-        <source>Portrait de Benjamina Randrianasolo</source>
-        <target>Portrait of Benjamina Randrianasolo</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/hero/hero.html</context>
-          <context context-type="linenumber">11,12</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="heroIntro" datatype="html">
         <source> Je conçois des applications web complètes en TypeScript, de l&apos;interface au serveur Node.js : des interfaces accessibles, une architecture facile à faire évoluer et du code pensé pour durer. Ma spécialité : Angular. </source>
         <target>I build complete web applications in TypeScript, from the interface to the Node.js server: accessible interfaces, an architecture that is easy to evolve and code built to last. My specialty: Angular.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/hero/hero.html</context>
-          <context context-type="linenumber">16,19</context>
+          <context context-type="linenumber">7,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="heroStack" datatype="html">
@@ -819,7 +767,7 @@
         <target>I also work with Vue.js and React. On the server side, I build Node.js APIs and microservices with Nest.js or Express.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/hero/hero.html</context>
-          <context context-type="linenumber">21,24</context>
+          <context context-type="linenumber">12,15</context>
         </context-group>
       </trans-unit>
       <trans-unit id="heroCv" datatype="html">
@@ -827,7 +775,7 @@
         <target>Download the resume</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/hero/hero.html</context>
-          <context context-type="linenumber">42,44</context>
+          <context context-type="linenumber">33,35</context>
         </context-group>
       </trans-unit>
       <trans-unit id="heroContact" datatype="html">
@@ -835,63 +783,15 @@
         <target>Contact me</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/hero/hero.html</context>
-          <context context-type="linenumber">44,47</context>
+          <context context-type="linenumber">35,38</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="projectsTitle" datatype="html">
-        <source>Projets</source>
-        <target>Projects</target>
+      <trans-unit id="heroPortraitAlt" datatype="html">
+        <source>Portrait de Benjamina Randrianasolo</source>
+        <target>Portrait of Benjamina Randrianasolo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">4,6</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="projectsClientTitle" datatype="html">
-        <source>Projets clients</source>
-        <target>Client projects</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">6,8</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="projectPlanningWeb" datatype="html">
-        <source>Logiciel de planning en ligne</source>
-        <target>Online scheduling software</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">11,13</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="projectPlanningHybrid" datatype="html">
-        <source>Planning mobile en version hybride</source>
-        <target>Hybrid mobile scheduling app</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">21,23</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="projectPhotovoltaic" datatype="html">
-        <source>Boutique en ligne de matériel solaire</source>
-        <target>Online store for solar equipment</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">34,36</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="projectGasStation" datatype="html">
-        <source>Gestion de station-service sur mobile</source>
-        <target>Gas station management on mobile</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">43,45</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="projectStock" datatype="html">
-        <source>Suivi de stock sur le web et le mobile</source>
-        <target>Stock tracking on web and mobile</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">49,51</context>
+          <context context-type="sourcefile">src/app/blocs/hero/hero.html</context>
+          <context context-type="linenumber">44,45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="projectsPersonalTitle" datatype="html">
@@ -899,7 +799,39 @@
         <target>Personal projects</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/projects/projects.html</context>
-          <context context-type="linenumber">53,55</context>
+          <context context-type="linenumber">3,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="projectPdfViewerDescription" datatype="html">
+        <source>Visionneuse PDF accessible pour Angular, basée sur les signals et publiée sur npm.</source>
+        <target>Accessible, signal-based PDF viewer for Angular, published on npm.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/projects/projects.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="projectGanttDescription" datatype="html">
+        <source>Diagramme de Gantt calculé à partir des tâches et de leurs dépendances : dates au plus tôt et au plus tard, marges et chemin critique.</source>
+        <target>Gantt chart computed from tasks and their dependencies: earliest and latest dates, slack and critical path.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/projects/projects.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="projectAssignmentDescription" datatype="html">
+        <source>Résolution pas à pas du problème d&apos;affectation par la méthode hongroise, en minimisation comme en maximisation.</source>
+        <target>Step-by-step solver for the assignment problem using the Hungarian method, for both minimisation and maximisation.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/projects/projects.ts</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="projectClassDiagramDescription" datatype="html">
+        <source>Éditeur de diagrammes de classes UML dans le navigateur : classes, interfaces, relations, sauvegarde et import.</source>
+        <target>In-browser UML class diagram editor: classes, interfaces, relationships, saving and importing.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/blocs/projects/projects.ts</context>
+          <context context-type="linenumber">53</context>
         </context-group>
       </trans-unit>
       <trans-unit id="skillsTitle" datatype="html">
@@ -907,7 +839,7 @@
         <target>Skills</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/skills/skills.html</context>
-          <context context-type="linenumber">4,6</context>
+          <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
       <trans-unit id="skillsIntro" datatype="html">
@@ -915,7 +847,7 @@
         <target>Grouped by level of proficiency.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/skills/skills.html</context>
-          <context context-type="linenumber">6,7</context>
+          <context context-type="linenumber">4,6</context>
         </context-group>
       </trans-unit>
       <trans-unit id="skillsExpert" datatype="html">
@@ -923,7 +855,7 @@
         <target>Expert</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/skills/skills.ts</context>
-          <context context-type="linenumber">27</context>
+          <context context-type="linenumber">29</context>
         </context-group>
       </trans-unit>
       <trans-unit id="skillsAdvanced" datatype="html">
@@ -931,7 +863,7 @@
         <target>Advanced</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/skills/skills.ts</context>
-          <context context-type="linenumber">42</context>
+          <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
       <trans-unit id="skillsIntermediate" datatype="html">
@@ -939,7 +871,7 @@
         <target>Intermediate</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/skills/skills.ts</context>
-          <context context-type="linenumber">65</context>
+          <context context-type="linenumber">67</context>
         </context-group>
       </trans-unit>
       <trans-unit id="skillsBasics" datatype="html">
@@ -947,7 +879,7 @@
         <target>Basic knowledge</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/skills/skills.ts</context>
-          <context context-type="linenumber">70</context>
+          <context context-type="linenumber">72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="skillsExploring" datatype="html">
@@ -955,7 +887,7 @@
         <target>Exploring and academic</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/blocs/skills/skills.ts</context>
-          <context context-type="linenumber">79</context>
+          <context context-type="linenumber">81</context>
         </context-group>
       </trans-unit>
       <trans-unit id="languageNavigation" datatype="html">

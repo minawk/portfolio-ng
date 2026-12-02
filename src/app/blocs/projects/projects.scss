@@ -1,110 +1,110 @@
 @use 'mixins' as *;
 
 .projects {
-  @include section;
-
-  h3,
-  h4 {
+  > .body {
+    display: grid;
+    gap: var(--space-12) var(--space-8);
     margin: 0;
-    font-weight: 700;
+    padding: 0;
+    list-style: none;
+
+    @include screen($md) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  /* The whole card is one link target, through the title's stretched link. */
+  article {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    border-radius: var(--radius);
+
+    &:has(a:focus-visible) {
+      outline: 2px solid var(--color-focus);
+      outline-offset: var(--space-2);
+    }
+
+    &:hover {
+      img {
+        box-shadow: var(--shadow-3);
+        transform: translateY(-2px);
+      }
+
+      h3 a {
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.2em;
+      }
+
+      app-icon {
+        transform: translate(2px, -2px);
+      }
+    }
+  }
+
+  /*
+   * A partial screenshot shown close to its real size reads better than the whole
+   * app scaled down. The translucent inner outline stops light screenshots from
+   * bleeding into the page.
+   */
+  img {
+    width: 100%;
+    height: auto;
+    margin-bottom: var(--space-2);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius);
+    outline: 1px solid hsl(40 30% 15% / 0.12);
+    outline-offset: -1px;
+    box-shadow: var(--shadow-1);
+    transition:
+      box-shadow 0.2s ease,
+      transform 0.2s ease;
   }
 
   h3 {
-    margin-top: 0.75rem;
-    font-size: 1.125rem;
-  }
-
-  h4 {
-    font-size: 1.05rem;
-  }
-
-  .clients {
-    display: grid;
-    gap: 1rem;
-    width: 100%;
     margin: 0;
-    padding: 0;
-    list-style: none;
-
-    @include screen(768px) {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    > li {
-      display: flex;
-    }
-
-    article {
-      display: flex;
-      flex: 1;
-      flex-direction: column;
-      gap: 0.5rem;
-      padding: 1.25rem;
-      border: 1px solid var(--card-border);
-      border-radius: var(--radius-md);
-      background: var(--color-surface);
-      box-shadow: var(--elevation-1);
-      transition: box-shadow 0.2s ease;
-
-      &:hover {
-        box-shadow: var(--elevation-3);
-      }
-    }
-
-    p {
-      margin: 0;
-      color: var(--color-text-muted);
-    }
+    font-size: var(--text-xl);
+    line-height: var(--leading-snug);
 
     a {
-      color: var(--color-accent);
-      font-weight: 700;
-    }
-
-    p:last-child:has(a) {
-      margin-top: auto;
-    }
-  }
-
-  .personal {
-    display: grid;
-    gap: 1rem;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-
-    @include screen(768px) {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    @include screen(1024px) {
-      grid-template-columns: 1fr 1fr 1fr;
-    }
-
-    a {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      color: inherit;
-      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      color: var(--color-text);
       text-decoration: none;
 
-      &:hover {
-        color: var(--color-accent);
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+      }
 
-        img {
-          box-shadow: var(--elevation-3);
-        }
+      &:focus-visible {
+        outline: none;
       }
     }
+  }
 
-    img {
-      width: 100%;
-      height: auto;
-      border-radius: var(--radius-md);
-      box-shadow: var(--elevation-1);
-      transition: box-shadow 0.2s ease;
+  app-icon {
+    width: 1.125rem;
+    height: 1.125rem;
+    color: var(--color-text-subtle);
+    transition: transform 0.15s ease;
+  }
+
+  p {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: var(--text-base);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    img,
+    app-icon {
+      transition: none;
     }
   }
 }

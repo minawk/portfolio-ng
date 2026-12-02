@@ -1,27 +1,36 @@
-<section class="github reveal" id="github">
-  <div>
-    <h2>
-      <app-icon name="github" />
-      <span i18n="@@githubTitle">Derniers dépôts</span>
-    </h2>
-    <a href="https://github.com/minawk">
-      <app-icon name="github" />
+<section class="section github reveal" id="github">
+  <header class="intro">
+    <h2 i18n="@@githubTitle">Derniers dépôts</h2>
+    <a class="profile" href="https://github.com/minawk">
       <span i18n="@@githubProfile">Voir GitHub</span>
+      <app-icon name="arrow-right" />
     </a>
+  </header>
+  <div class="body">
+    @if (repositories.error()) {
+      <div class="empty">
+        <span class="mark" aria-hidden="true">
+          <app-icon name="github" />
+        </span>
+        <p i18n="@@githubUnavailable">Les dépôts GitHub sont indisponibles pour le moment.</p>
+        <a class="profile" href="https://github.com/minawk">
+          <span i18n="@@githubProfile">Voir GitHub</span>
+          <app-icon name="arrow-right" />
+        </a>
+      </div>
+    } @else if (repositories.hasValue()) {
+      <ul>
+        @for (repository of repositories.value(); track repository.name) {
+          <li>
+            <h3>
+              <a [href]="repository.url">{{ repository.name }}</a>
+            </h3>
+            @if (repository.description) {
+              <p>{{ repository.description }}</p>
+            }
+          </li>
+        }
+      </ul>
+    }
   </div>
-  @if (repositories.error()) {
-    <p i18n="@@githubUnavailable">Les dépôts GitHub sont indisponibles pour le moment.</p>
-  } @else if (repositories.hasValue()) {
-    <ul>
-      @for (repository of repositories.value(); track repository.name) {
-        <li>
-          <h3>{{ repository.name }}</h3>
-          @if (repository.description) {
-            <p>{{ repository.description }}</p>
-          }
-          <a [href]="repository.url" i18n="@@githubRepository">Voir le dépôt</a>
-        </li>
-      }
-    </ul>
-  }
 </section>

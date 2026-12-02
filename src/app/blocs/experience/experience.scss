@@ -1,138 +1,137 @@
 @use 'mixins' as *;
 
 .experience {
-  @include section;
-
-  h3 {
+  > .body {
     margin: 0;
-    font-size: 1.125rem;
-    font-weight: 700;
-    line-height: 1.35;
-  }
-
-  ol {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    max-width: 48rem;
-    margin: 0.5rem 0 0;
     padding: 0;
     list-style: none;
-    border-left: 2px solid color-mix(in srgb, var(--color-accent) 45%, transparent);
-  }
 
-  ol > li {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-    padding: 0 0 2.25rem 1.5rem;
+    > li {
+      display: grid;
+      gap: var(--space-2);
 
-    &::before {
-      content: '';
-      position: absolute;
-      top: 0.35rem;
-      left: 0;
-      width: 0.75rem;
-      height: 0.75rem;
-      border: 2px solid var(--color-accent);
-      border-radius: 50%;
-      background: var(--color-bg);
-      transform: translateX(-50%);
-    }
-  }
-
-  .heading {
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
-
-    @include screen(768px) {
-      flex-direction: row;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-  }
-
-  time {
-    flex-shrink: 0;
-    color: var(--color-text-muted);
-    font-size: 0.875rem;
-    font-variant-numeric: tabular-nums;
-    font-weight: 700;
-    letter-spacing: 0.01em;
-  }
-
-  .duties {
-    margin: 0;
-    padding-left: 1.15rem;
-    line-height: 1.65;
-
-    li + li {
-      margin-top: 0.35rem;
-    }
-  }
-
-  .technologies {
-    display: flex;
-    flex-direction: column;
-    gap: 0.45rem;
-
-    p {
-      margin: 0;
-      color: var(--color-text-muted);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    li {
-      padding: 0.2rem 0.6rem;
-      border: 1px solid transparent;
-      border-radius: var(--radius-xs);
-      background: color-mix(in srgb, var(--color-accent) 14%, transparent);
-      color: var(--color-accent);
-      font-size: 0.8125rem;
-      font-weight: 700;
-      transition:
-        background-color 0.15s ease,
-        border-color 0.15s ease;
-
-      &:hover {
-        border-color: var(--color-secondary);
-        background: color-mix(in srgb, var(--color-secondary) 35%, var(--color-surface));
+      @include screen($lg) {
+        grid-template-columns: 9rem minmax(0, 1fr);
+        column-gap: var(--space-8);
       }
     }
   }
 
-  .references {
+  .period {
+    color: var(--color-text-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    font-variant-numeric: tabular-nums;
+    line-height: var(--leading-normal);
+
+    @include screen($lg) {
+      padding-top: 0.2rem;
+    }
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    min-width: 0;
+  }
+
+  h3 {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    line-height: var(--leading-snug);
+  }
+
+  .role {
+    font-size: var(--text-xl);
+  }
+
+  .separator {
+    @include visually-hidden;
+  }
+
+  .company {
+    color: var(--color-link);
+    font-size: var(--text-base);
+  }
+
+  /* More space between bullets than between the lines of one bullet. */
+  .duties {
+    max-width: 65ch;
+    margin: 0;
+    padding-left: var(--space-4);
+    list-style-type: disc;
+
+    li {
+      padding-left: var(--space-1);
+
+      + li {
+        margin-top: var(--space-2);
+      }
+
+      &::marker {
+        color: var(--color-accent);
+      }
+    }
+  }
+
+  /* No "Technologies" label: a list of tool names explains itself. */
+  .stack {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.35rem 0.75rem;
     margin: 0;
+    padding: 0;
     color: var(--color-text-muted);
-    font-size: 0.875rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    list-style: none;
 
-    span {
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+    li + li::before {
+      content: '·' / '';
+      margin: 0 var(--space-2);
     }
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--text-base);
 
     a {
-      color: var(--color-accent);
-      font-weight: 700;
+      @include link-highlight;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-1);
+      min-height: 2.75rem;
+      background-position: 0 calc(50% + 0.35em);
+      background-size: 100% 0.35em;
+
+      &:hover {
+        background-size: 100% 0.7em;
+      }
+    }
+
+    app-icon {
+      width: 1rem;
+      height: 1rem;
+      color: var(--color-text-subtle);
+    }
+  }
+
+  /* Internships matter less: same structure, less visual weight. */
+  .minor {
+    .role {
+      font-size: var(--text-lg);
+    }
+
+    .duties {
+      color: var(--color-text-muted);
+      font-size: var(--text-base);
     }
   }
 }
